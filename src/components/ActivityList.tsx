@@ -1,7 +1,7 @@
 import { useWeb3 } from '../hooks/useWeb3';
 import { CHAINS } from '../services/chainConfig';
 import { TransactionItem } from './TransactionItem';
-import { FiUser, FiRotateCcw, FiAlertCircle, FiInbox } from 'react-icons/fi';
+import { FiUser, FiRotateCcw, FiAlertCircle, FiInbox} from 'react-icons/fi';
 
 export function ActivityList() {
   const { wallet, activity } = useWeb3();
